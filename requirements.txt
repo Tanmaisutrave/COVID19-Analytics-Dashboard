@@ -1,6 +1,7 @@
 streamlit
 pandas
-matplotlib
 numpy
-seaborn
+matplotlib
 plotly
+folium
+streamlit-folium
